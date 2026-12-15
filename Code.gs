@@ -23,7 +23,7 @@
  */
 
 // === KONFIGURASI ID SPREADSHEET & DRIVE ===
-var SPREADSHEET_ID = ''; // Biarkan kosong jika script menempel di Spreadsheet
+var SPREADSHEET_ID = '1JS-zfKPYcU1jqz9w3qk0c31C1_BtmS_ZiwHTipphMRw'; // Spreadsheet Data Peminjaman Alat PECC
 var DRIVE_FOLDER_ID = '1fDfHBVySZoH8TdJT6u4uf7-6sgvpzRIL'; // Folder Google Drive Bukti Bayar, Surat Docs & SPJ PECC
 
 // Default 9 alat awal (hanya dipakai jika sheet Inventaris_Alat masih kosong)
