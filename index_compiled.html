@@ -1960,8 +1960,17 @@ const state = {
   loans: [],
   cart: [],
 
-  // Google Spreadsheet Backend URL (Apps Script Web App)
-  appsScriptUrl: localStorage.getItem('pecc_event_apps_script_url') || 'https://script.google.com/macros/s/AKfycbwoV2EhBfMwVnVlF7CHpjwoT7ggAhmryQb7dM4jyP3iKNHfOIs7P_Bv9fi4viQ7seNC/exec',
+  // Google Spreadsheet Backend URL (Apps Script Web App v2.1)
+  appsScriptUrl: (function() {
+    const NEW_URL = 'https://script.google.com/macros/s/AKfycbzGVEl2pPh34NXarGhD1BWZbOJ2AmvaJT-V8BHzAvVaGkaTiJHpy4ny9IyOk2CIOo3jHA/exec';
+    const OLD_URL = 'https://script.google.com/macros/s/AKfycbwoV2EhBfMwVnVlF7CHpjwoT7ggAhmryQb7dM4jyP3iKNHfOIs7P_Bv9fi4viQ7seNC/exec';
+    const saved = localStorage.getItem('pecc_event_apps_script_url');
+    if (!saved || saved === OLD_URL) {
+      localStorage.setItem('pecc_event_apps_script_url', NEW_URL);
+      return NEW_URL;
+    }
+    return saved;
+  })(),
   isSyncing: false,
   isSubmitting: false,
   isOnlineWithSheets: false,
