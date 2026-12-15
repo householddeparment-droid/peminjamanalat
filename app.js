@@ -159,28 +159,28 @@ function defaultCatalogItems() {
   return [
     {
       id: 'itm-speaker',
-      name: 'Speaker Portable Bluetooth',
+      name: 'Speaker Aktif Polytron Bluetooth',
       category: 'sound',
       categoryLabel: 'Sound & Audio',
       price: 30000,
       stock: 1,
       available: true,
       image: 'images/speaker.jpg',
-      desc: 'Speaker portable aktif troli lengkap dengan roda, handle, suara bertenaga, bluetooth & kabel charger. Cocok untuk indoor maupun outdoor.',
+      desc: 'Speaker aktif Polytron sepasang (Bluetooth, USB, AUX). Suara jernih & bertenaga, cocok untuk seminar & event indoor/outdoor.',
       tag: '🔥 TERLARIS',
       tagColor: 'orange'
     },
     {
       id: 'itm-mic',
-      name: 'Microphone Wireless Set (2 Mic)',
+      name: 'Microphone Wireless Set (Isi 2 Mic)',
       category: 'sound',
       categoryLabel: 'Sound & Audio',
       price: 20000,
       stock: 1,
       available: true,
       image: 'images/mic.jpg',
-      desc: '1 set isi 2 mic wireless handheld + receiver UHF anti-storing frekuensi stabil jangkauan 30 meter. Include baterai & adapter.',
-      tag: 'POPULER',
+      desc: '1 set isi 2 unit mic wireless handheld + receiver UHF anti-storing frekuensi stabil jangkauan 30 meter.',
+      tag: '1 SET (2 MIC)',
       tagColor: 'yellow'
     },
     {
@@ -189,7 +189,7 @@ function defaultCatalogItems() {
       category: 'atribut',
       categoryLabel: 'Atribut Acara',
       price: 2000,
-      stock: 2,
+      stock: 1,
       available: true,
       image: 'images/bendera_polines.jpg',
       desc: 'Bendera institusi Politeknik Negeri Semarang kain satin premium dengan lambang resmi Polines. Wajib untuk sidang, pelantikan & event formal.',
@@ -202,7 +202,7 @@ function defaultCatalogItems() {
       category: 'atribut',
       categoryLabel: 'Atribut Acara',
       price: 2000,
-      stock: 2,
+      stock: 1,
       available: true,
       image: 'images/bendera_mp.jpg',
       desc: 'Bendera Merah Putih standar upacara resmi & panggung acara kampus. Bahan kain tebal tidak mudah kusut.',
@@ -215,7 +215,7 @@ function defaultCatalogItems() {
       category: 'dekorasi',
       categoryLabel: 'Dekorasi Meja',
       price: 2000,
-      stock: 2,
+      stock: 5,
       available: true,
       image: 'images/taplak.jpg',
       desc: 'Taplak meja motif ornamen hijau floral/batik estetik. Sangat cocok untuk meja narasumber seminar, meja juri, atau registrasi.',
@@ -1000,6 +1000,7 @@ function renderProductCards(gridEl) {
           <h3 class="product-title" title="${item.name}" onclick="openProductQuickView('${item.id}')" style="cursor:pointer">
             ${item.name}
           </h3>
+          ${item.desc ? `<p class="product-desc-preview" onclick="openProductQuickView('${item.id}')" title="${item.desc}">${item.desc}</p>` : ''}
 
           <div class="product-price-row">
             <span class="price-currency">${fmt(item.price)}</span>

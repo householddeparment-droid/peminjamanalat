@@ -29,11 +29,11 @@ var DRIVE_FOLDER_ID = '1fDfHBVySZoH8TdJT6u4uf7-6sgvpzRIL'; // Folder Google Driv
 // Default 9 alat awal (hanya dipakai jika sheet Inventaris_Alat masih kosong)
 function getDefaultItemsRows() {
   return [
-    ['itm-speaker', 'Speaker Portable Bluetooth', 'sound', 'Sound & Audio', 30000, 1, 'images/speaker.jpg', 'Speaker portable aktif troli lengkap dengan roda, handle, suara bertenaga, bluetooth & kabel charger.', '🔥 TERLARIS', 'orange', 'TRUE'],
-    ['itm-mic', 'Microphone Wireless Set (2 Mic)', 'sound', 'Sound & Audio', 20000, 1, 'images/mic.jpg', '1 set isi 2 mic wireless handheld + receiver UHF anti-storing frekuensi stabil. Include baterai & adapter.', 'POPULER', 'yellow', 'TRUE'],
-    ['itm-bendera-polines', 'Bendera Polines Resmi', 'atribut', 'Atribut Acara', 2000, 2, 'images/bendera_polines.jpg', 'Bendera institusi Politeknik Negeri Semarang kain satin premium dengan lambang resmi Polines.', 'WAJIB RESMI', 'yellow', 'TRUE'],
-    ['itm-bendera-mp', 'Bendera Merah Putih', 'atribut', 'Atribut Acara', 2000, 2, 'images/bendera_mp.jpg', 'Bendera Merah Putih standar upacara resmi & panggung acara kampus.', 'STANDARD', 'yellow', 'TRUE'],
-    ['itm-taplak', 'Taplak Meja Artificial Elegan', 'dekorasi', 'Dekorasi Meja', 2000, 2, 'images/taplak.jpg', 'Taplak meja motif ornamen hijau floral/batik estetik untuk meja narasumber, juri, atau registrasi.', 'ESTETIK', 'yellow', 'TRUE'],
+    ['itm-speaker', 'Speaker Aktif Polytron Bluetooth', 'sound', 'Sound & Audio', 30000, 1, 'images/speaker.jpg', 'Speaker aktif Polytron sepasang (Bluetooth, USB, AUX). Suara jernih & bertenaga, cocok untuk seminar & event indoor/outdoor.', '🔥 TERLARIS', 'orange', 'TRUE'],
+    ['itm-mic', 'Microphone Wireless Set (Isi 2 Mic)', 'sound', 'Sound & Audio', 20000, 1, 'images/mic.jpg', '1 set isi 2 unit mic wireless handheld + receiver UHF anti-storing frekuensi stabil jangkauan 30 meter.', '1 SET (2 MIC)', 'yellow', 'TRUE'],
+    ['itm-bendera-polines', 'Bendera Polines Resmi', 'atribut', 'Atribut Acara', 2000, 1, 'images/bendera_polines.jpg', 'Bendera institusi Politeknik Negeri Semarang kain satin premium dengan lambang resmi Polines.', 'WAJIB RESMI', 'yellow', 'TRUE'],
+    ['itm-bendera-mp', 'Bendera Merah Putih', 'atribut', 'Atribut Acara', 2000, 1, 'images/bendera_mp.jpg', 'Bendera Merah Putih standar upacara resmi & panggung acara kampus.', 'STANDARD', 'yellow', 'TRUE'],
+    ['itm-taplak', 'Taplak Meja Artificial Elegan', 'dekorasi', 'Dekorasi Meja', 2000, 5, 'images/taplak.jpg', 'Taplak meja motif ornamen hijau floral/batik estetik untuk meja narasumber, juri, atau registrasi.', 'ESTETIK', 'yellow', 'TRUE'],
     ['itm-greenscreen', 'Green Screen Mini Backdrop', 'tech', 'Visual & Tech', 5000, 1, 'images/greenscreen.jpg', 'Background kain green screen polos chroma key untuk live streaming, webinar hybrid, atau video shooting.', 'LIVE STREAM', 'yellow', 'TRUE'],
     ['itm-akrilik', 'Akrilik Nama Meja (Stand Name)', 'dekorasi', 'Dekorasi Meja', 4000, 4, 'images/akrilik.jpg', 'Stand akrilik segitiga bening tebal untuk nama pemateri, juri, meja VIP, atau nomor peserta.', 'VIP MEJA', 'yellow', 'TRUE'],
     ['itm-webcam', 'Web Cam HD 1080p USB', 'tech', 'Visual & Tech', 10000, 1, 'images/webcam.jpg', 'Webcam Full HD 1080p plug & play USB, autofocus dan mic internal jernih untuk hybrid meeting & Zoom.', 'HIGH QUALITY', 'orange', 'TRUE'],

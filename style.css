@@ -343,6 +343,18 @@ body {
 }
 
 /* INLINE BOOKED DATES STRIP ON PRODUCT CARD */
+.product-desc-preview {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  line-height: 1.4;
+  margin-bottom: 0.55rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  cursor: pointer;
+}
 .booked-dates-strip {
   font-size: 0.72rem;
   font-weight: 700;
