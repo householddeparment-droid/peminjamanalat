@@ -35,7 +35,6 @@ function getDefaultItemsRows() {
     ['itm-bendera-mp', 'Bendera Merah Putih', 'atribut', 'Atribut Acara', 2000, 1, 'images/bendera_mp.jpg', 'Bendera Merah Putih standar upacara resmi & panggung acara kampus.', 'STANDARD', 'yellow', 'TRUE'],
     ['itm-taplak', 'Taplak Meja Artificial Elegan', 'dekorasi', 'Dekorasi Meja', 2000, 5, 'images/taplak.jpg', 'Taplak meja motif ornamen hijau floral/batik estetik untuk meja narasumber, juri, atau registrasi.', 'ESTETIK', 'yellow', 'TRUE'],
     ['itm-greenscreen', 'Green Screen Mini Backdrop', 'tech', 'Visual & Tech', 5000, 1, 'images/greenscreen.jpg', 'Background kain green screen polos chroma key untuk live streaming, webinar hybrid, atau video shooting.', 'LIVE STREAM', 'yellow', 'TRUE'],
-    ['itm-akrilik', 'Akrilik Nama Meja (Stand Name)', 'dekorasi', 'Dekorasi Meja', 4000, 4, 'images/akrilik.jpg', 'Stand akrilik segitiga bening tebal untuk nama pemateri, juri, meja VIP, atau nomor peserta.', 'VIP MEJA', 'yellow', 'TRUE'],
     ['itm-webcam', 'Web Cam HD 1080p USB', 'tech', 'Visual & Tech', 10000, 1, 'images/webcam.jpg', 'Webcam Full HD 1080p plug & play USB, autofocus dan mic internal jernih untuk hybrid meeting & Zoom.', 'HIGH QUALITY', 'orange', 'TRUE'],
     ['itm-vas', 'Vas Bunga Artificial Meja', 'dekorasi', 'Dekorasi Meja', 2000, 2, 'images/vas_bunga.jpg', 'Vas keramik putih berisi bunga artificial elegan untuk meja narasumber & MC acara.', 'DEKORASI', 'yellow', 'TRUE']
   ];
